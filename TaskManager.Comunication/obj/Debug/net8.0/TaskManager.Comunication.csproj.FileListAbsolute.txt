@@ -1,0 +1,11 @@
+D:\source\TaskManager\TaskManager.Comunication\bin\Debug\net8.0\TaskManager.Comunication.deps.json
+D:\source\TaskManager\TaskManager.Comunication\bin\Debug\net8.0\TaskManager.Comunication.dll
+D:\source\TaskManager\TaskManager.Comunication\bin\Debug\net8.0\TaskManager.Comunication.pdb
+D:\source\TaskManager\TaskManager.Comunication\obj\Debug\net8.0\TaskManager.Comunication.GeneratedMSBuildEditorConfig.editorconfig
+D:\source\TaskManager\TaskManager.Comunication\obj\Debug\net8.0\TaskManager.Comunication.AssemblyInfoInputs.cache
+D:\source\TaskManager\TaskManager.Comunication\obj\Debug\net8.0\TaskManager.Comunication.AssemblyInfo.cs
+D:\source\TaskManager\TaskManager.Comunication\obj\Debug\net8.0\TaskManager.Comunication.csproj.CoreCompileInputs.cache
+D:\source\TaskManager\TaskManager.Comunication\obj\Debug\net8.0\TaskManager.Comunication.dll
+D:\source\TaskManager\TaskManager.Comunication\obj\Debug\net8.0\refint\TaskManager.Comunication.dll
+D:\source\TaskManager\TaskManager.Comunication\obj\Debug\net8.0\TaskManager.Comunication.pdb
+D:\source\TaskManager\TaskManager.Comunication\obj\Debug\net8.0\ref\TaskManager.Comunication.dll

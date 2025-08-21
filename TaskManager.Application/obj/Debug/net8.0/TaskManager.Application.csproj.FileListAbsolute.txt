@@ -1,0 +1,15 @@
+D:\source\TaskManager\TaskManager.Application\bin\Debug\net8.0\TaskManager.Application.deps.json
+D:\source\TaskManager\TaskManager.Application\bin\Debug\net8.0\TaskManager.Application.dll
+D:\source\TaskManager\TaskManager.Application\bin\Debug\net8.0\TaskManager.Application.pdb
+D:\source\TaskManager\TaskManager.Application\bin\Debug\net8.0\TaskManager.Comunication.dll
+D:\source\TaskManager\TaskManager.Application\bin\Debug\net8.0\TaskManager.Comunication.pdb
+D:\source\TaskManager\TaskManager.Application\obj\Debug\net8.0\TaskManager.Application.csproj.AssemblyReference.cache
+D:\source\TaskManager\TaskManager.Application\obj\Debug\net8.0\TaskManager.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\source\TaskManager\TaskManager.Application\obj\Debug\net8.0\TaskManager.Application.AssemblyInfoInputs.cache
+D:\source\TaskManager\TaskManager.Application\obj\Debug\net8.0\TaskManager.Application.AssemblyInfo.cs
+D:\source\TaskManager\TaskManager.Application\obj\Debug\net8.0\TaskManager.Application.csproj.CoreCompileInputs.cache
+D:\source\TaskManager\TaskManager.Application\obj\Debug\net8.0\TaskMana.898BD9DB.Up2Date
+D:\source\TaskManager\TaskManager.Application\obj\Debug\net8.0\TaskManager.Application.dll
+D:\source\TaskManager\TaskManager.Application\obj\Debug\net8.0\refint\TaskManager.Application.dll
+D:\source\TaskManager\TaskManager.Application\obj\Debug\net8.0\TaskManager.Application.pdb
+D:\source\TaskManager\TaskManager.Application\obj\Debug\net8.0\ref\TaskManager.Application.dll
